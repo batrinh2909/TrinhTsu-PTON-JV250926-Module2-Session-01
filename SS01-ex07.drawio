@@ -1,0 +1,67 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Page-1" id="dAFqrQrc2wJS6bCrrwHM">
+    <mxGraphModel dx="1554" dy="747" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="io7K12e7ajeFCWCaC_gQ-1" value="Service Usage" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-240" y="610" width="330" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="io7K12e7ajeFCWCaC_gQ-2" value="&lt;span style=&quot;font-family: Roboto, sans-serif; font-size: 16px; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt;Mã sử dụng dịch vụ PK&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-family: Roboto, sans-serif; font-size: 16px; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt; Mã đặt phòng PK&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: Roboto, sans-serif; font-size: 16px; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt; Mã dịch vụ PK&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: Roboto, sans-serif; font-size: 16px; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt; Ngày sử dụng&lt;/span&gt;&lt;/div&gt;" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" vertex="1" parent="io7K12e7ajeFCWCaC_gQ-1">
+          <mxGeometry y="50" width="330" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="io7K12e7ajeFCWCaC_gQ-3" value="Service" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="270" y="790" width="270" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="io7K12e7ajeFCWCaC_gQ-4" value="&lt;span style=&quot;font-family: Roboto, sans-serif; font-size: 16px; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt;Mã dịch vụ PK&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-family: Roboto, sans-serif; font-size: 16px; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt;Tên dịch vụ FK&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: Roboto, sans-serif; font-size: 16px; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt;Giá dịch vụ&lt;/span&gt;&lt;/div&gt;" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" vertex="1" parent="io7K12e7ajeFCWCaC_gQ-3">
+          <mxGeometry y="50" width="270" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="io7K12e7ajeFCWCaC_gQ-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="io7K12e7ajeFCWCaC_gQ-3" source="io7K12e7ajeFCWCaC_gQ-4" target="io7K12e7ajeFCWCaC_gQ-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="io7K12e7ajeFCWCaC_gQ-5" value="Reservation" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="400" width="290" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="io7K12e7ajeFCWCaC_gQ-21" value="Mã đặt phòng PK&lt;div&gt;Mã khách PK&lt;/div&gt;&lt;div&gt;Mã phòng PK&lt;/div&gt;&lt;div&gt;Ngày bắt đầu&lt;/div&gt;&lt;div&gt;Ngày kết thúc&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="io7K12e7ajeFCWCaC_gQ-5">
+          <mxGeometry y="50" width="290" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="io7K12e7ajeFCWCaC_gQ-7" value="Room" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="600" width="320" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="io7K12e7ajeFCWCaC_gQ-8" value="&lt;span style=&quot;white-space-collapse: preserve; font-family: Roboto, sans-serif; font-size: 16px; background-color: rgb(255, 255, 255);&quot;&gt;Mã phòng PK&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-family: Roboto, sans-serif; font-size: 16px; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt;Loại phòng FK&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: Roboto, sans-serif; font-size: 16px; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt;Giá mỗi đêm&lt;/span&gt;&lt;/div&gt;" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" vertex="1" parent="io7K12e7ajeFCWCaC_gQ-7">
+          <mxGeometry y="50" width="320" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="io7K12e7ajeFCWCaC_gQ-9" value="Guest" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="175" y="30" width="315" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="io7K12e7ajeFCWCaC_gQ-10" value="&lt;span style=&quot;font-family: Roboto, sans-serif; font-size: 16px; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt;Mã khách PK&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-family: Roboto, sans-serif; font-size: 16px; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt;Tên FK&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: Roboto, sans-serif; font-size: 16px; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt; Địa chỉ&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: Roboto, sans-serif; font-size: 16px; white-space-collapse: preserve; background-color: rgb(255, 255, 255);&quot;&gt; Email&lt;/span&gt;&lt;/div&gt;" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;" vertex="1" parent="io7K12e7ajeFCWCaC_gQ-9">
+          <mxGeometry y="50" width="315" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="io7K12e7ajeFCWCaC_gQ-22" value="" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERoneToMany;startArrow=ERmandOne;rounded=0;entryX=0.633;entryY=-0.002;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.995;exitY=0.097;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="io7K12e7ajeFCWCaC_gQ-9" target="io7K12e7ajeFCWCaC_gQ-5">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="250" y="320" as="sourcePoint" />
+            <mxPoint x="350" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="io7K12e7ajeFCWCaC_gQ-23" value="" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;rounded=0;exitX=1.01;exitY=0.109;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.603;entryY=-0.014;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="io7K12e7ajeFCWCaC_gQ-5" target="io7K12e7ajeFCWCaC_gQ-7">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="560" y="620" as="sourcePoint" />
+            <mxPoint x="660" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="io7K12e7ajeFCWCaC_gQ-24" value="" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERoneToMany;rounded=0;entryX=1.003;entryY=0.198;entryDx=0;entryDy=0;entryPerimeter=0;exitX=-0.006;exitY=0.191;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="io7K12e7ajeFCWCaC_gQ-5" target="io7K12e7ajeFCWCaC_gQ-2">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="120" y="740" as="sourcePoint" />
+            <mxPoint x="220" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="io7K12e7ajeFCWCaC_gQ-25" value="" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERoneToMany;rounded=0;entryX=1.013;entryY=0.623;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.54;exitY=-0.005;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="io7K12e7ajeFCWCaC_gQ-3" target="io7K12e7ajeFCWCaC_gQ-2">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="360" y="780" as="sourcePoint" />
+            <mxPoint x="275" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
